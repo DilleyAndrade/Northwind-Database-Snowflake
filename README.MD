@@ -57,7 +57,7 @@ Este repositório contém **dois modelos diferentes**:
 - `ddl_small.sql` — Script DDL (criação de tabelas e chaves estrangeiras)  
 - `dml_small.sql` — Inserts com dados de exemplo
 
-### **Northwind Extended**
+### **Northwind Full**
 - `ddl_full.sql` — Script DDL  
 - `dml_full.sql` — Inserts com dados de exemplo
 
@@ -67,7 +67,7 @@ Este repositório contém **dois modelos diferentes**:
 ### **Northwind Small**
 ![Northwind Schema](/mer_small.png?raw=true)
 
-### **Northwind Extended**
+### **Northwind Full**
 ![Northwind Schema](/mer_extended.png?raw=true)
 
 ---
