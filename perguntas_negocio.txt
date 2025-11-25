@@ -1,0 +1,40 @@
+1. Quais clientes fizeram pedidos no último mês?
+2. Quais produtos estão com estoque abaixo do nível mínimo?
+3. Quais pedidos ainda não foram enviados?
+4. Quais fornecedores fornecem mais de cinco produtos?
+5. Quais produtos foram descontinuados?
+6. Qual funcionário criou mais pedidos no último trimestre?
+7. Quais pedidos tiveram desconto aplicado?
+8. Quais produtos mais aparecem nos pedidos?
+9. Quais clientes nunca realizaram um pedido?
+10. Quais pedidos possuem status pendente?
+11. Quais transportadoras realizaram mais entregas?
+12. Quais compras ainda aguardam aprovação?
+13. Quais compras já foram entregues?
+14. Quais produtos geram mais receita?
+15. Quais produtos geram mais custo no inventário?
+16. Quais funcionários possuem maior volume total de vendas?
+17. Quais pedidos ultrapassaram a data de entrega estimada?
+18. Quais clientes têm maior valor acumulado em pedidos?
+19. Quais produtos tiveram mais transações de inventário no último ano?
+20. Quais fornecedores têm maior custo médio de itens fornecidos?
+21. Quais categorias de produto representam maior parte das vendas?
+22. Quais pedidos foram enviados para países específicos?
+23. Quais produtos apresentaram queda de vendas ao longo do tempo?
+24. Quais produtos tiveram aumento de preço significativo?
+25. Quais clientes fizeram compras repetidas em um período curto?
+26. Quais pedidos foram criados e cancelados antes de serem enviados?
+27. Quais fornecedores atrasam mais entregas de ordens de compra?
+28. Quais produtos exigem maior volume de reposição anual?
+29. Quais funcionários têm maior média de valor por pedido criado?
+30. Quais clientes compram mais produtos de categorias específicas?
+31. Quais regiões geram maior volume de vendas?
+32. Quais produtos frequentemente entram e saem do estoque?
+33. Quais ordens de compra foram totalmente recebidas e conferidas?
+34. Quais pedidos aplicaram taxas maiores que a média?
+35. Quais itens apresentam maior margem (preço de venda – custo do inventário)?
+36. Quais funcionários gerenciam mais pedidos com problemas (atraso, falta de estoque, devoluções)?
+37. Quais transportadoras possuem maior taxa de entregas no prazo?
+38. Quais clientes apresentam maior potencial de churn por falta de compras recentes?
+39. Quais produtos geram maior impacto financeiro quando estão sem estoque?
+40. Quais fornecedores têm maior diversidade de produtos fornecidos?
